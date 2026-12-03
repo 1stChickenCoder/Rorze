@@ -1,0 +1,26 @@
+# .NET / Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
+TestResults/
+# C/C++
+build/
+out/
+*.o
+*.obj
+*.exe
+*.dll
+*.pdb
+*.ilk
+# Arduino / PlatformIO
+.pio/
+# CODESYS
+*.bak
+*.compileinfo
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+__pycache__/

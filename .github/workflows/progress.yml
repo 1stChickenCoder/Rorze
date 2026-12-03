@@ -1,0 +1,40 @@
+name: Update progress
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "weeks/**"
+      - "checklists/**"
+      - "logs/**"
+      - "interview/**"
+  schedule:
+    - cron: "0 15 * * *" # 22:00 gio Viet Nam, cap nhat so ngay con lai
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  progress:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Tinh tien do
+        env:
+          TZ: Asia/Ho_Chi_Minh
+        run: python scripts/progress.py
+      - name: Commit README neu thay doi
+        run: |
+          if git diff --quiet README.md; then
+            echo "Khong co thay doi"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore: cap nhat tien do"
+          git push
