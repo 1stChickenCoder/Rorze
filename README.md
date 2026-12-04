@@ -11,9 +11,9 @@ Xuất phát điểm: kỹ sư Điện tử viễn thông (PTIT), 1 năm làm we
 _Cập nhật tự động: 04/12/2026_
 
 - 📅 Tuần hiện tại: **W00** · còn **143** ngày tới tuần phỏng vấn
-- 📝 Số ngày có log: **1** / 2 ngày đã qua · chuỗi hiện tại: **1** ngày
+- 📝 Số ngày có log: **2** / 2 ngày đã qua · chuỗi hiện tại: **2** ngày
 
-**Tổng lộ trình:** `░░░░░░░░░░░░░░░░░░░░`  0.0% (0/348 việc)
+**Tổng lộ trình:** `░░░░░░░░░░░░░░░░░░░░`  0.6% (2/347 việc)
 
 **Kỹ năng (checklists):**
 
@@ -29,7 +29,7 @@ _Cập nhật tự động: 04/12/2026_
 
 | Tuần | Tiến độ | Xong |
 |---|---|---|
-| [W00](weeks/W00.md) ◀ tuần này | `░░░░░░░░░░░░`  0.0% | 0/14 |
+| [W00](weeks/W00.md) ◀ tuần này | `██░░░░░░░░░░` 15.4% | 2/13 |
 | [W01](weeks/W01.md) | `░░░░░░░░░░░░`  0.0% | 0/23 |
 | [W02](weeks/W02.md) | `░░░░░░░░░░░░`  0.0% | 0/22 |
 | [W03](weeks/W03.md) | `░░░░░░░░░░░░`  0.0% | 0/20 |
