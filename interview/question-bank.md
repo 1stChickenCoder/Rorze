@@ -39,7 +39,8 @@ Cách dùng: viết câu trả lời của **chính bạn** ngay dưới mỗi c
 - [ ] Delegate vs event.
 - [ ] `IDisposable`, `using`, GC.
 - [ ] Interface vs abstract class.
-- [ ] Cập nhật UI WPF/WinForms từ luồng nền thế nào?
+- [ ] Cập nhật UI (WPF/WinForms/Avalonia) từ luồng nền thế nào?
+- [ ] Avalonia khác WPF ở đâu? Chuyển sang WPF cần đổi gì?
 - [ ] MVVM là gì, lợi ích?
 - [ ] Đọc dữ liệu từ `SerialPort` thế nào để không bị mất/cắt frame?
 - [ ] Làm sao test code giao tiếp phần cứng khi không có phần cứng?

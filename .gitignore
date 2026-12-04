@@ -23,4 +23,7 @@ out/
 .DS_Store
 Thumbs.db
 .vscode/
+.idea/
+cmake-build-*/
+*.dylib
 __pycache__/

@@ -15,7 +15,7 @@ Mỗi project nằm trong thư mục riêng, có README (tiếng Anh), ảnh/GIF
 | Module relay, LED, nút nhấn, biến trở, breadboard, dây | Thực hành I/O |
 | (Tùy chọn) Logic analyzer 8 kênh giá rẻ | Xem tín hiệu UART |
 
-Chưa có phần cứng thì dùng Wokwi (mô phỏng Arduino online) và com0com (cổng COM ảo).
+Chưa có phần cứng thì dùng Wokwi (mô phỏng Arduino online) và socat (cặp cổng serial ảo trên Mac, xem `docs/setup-macos.md`).
 
 ---
 
@@ -23,7 +23,7 @@ Chưa có phần cứng thì dùng Wokwi (mô phỏng Arduino online) và com0co
 
 **Mục đích:** chứng minh viết được app desktop .NET giao tiếp thiết bị qua cổng serial.
 
-- WPF + MVVM (CommunityToolkit.Mvvm), .NET 8
+- Avalonia + MVVM (CommunityToolkit.Mvvm), .NET 8, chạy trên Mac (code XAML/MVVM gần như dùng lại được cho WPF)
 - Chọn cổng COM, baud, parity, stop bit; kết nối/ngắt
 - Gửi/nhận dạng text và hex; tùy chọn ký tự kết thúc (CR, LF, CRLF)
 - Log có timestamp, phân biệt TX/RX, lưu ra file
@@ -41,7 +41,7 @@ Chưa có phần cứng thì dùng Wokwi (mô phỏng Arduino online) và com0co
 - State machine: `IDLE → HOMING → IDLE → MOVING → IDLE`, bất kỳ → `ALARM`, `RST` về `IDLE`
 - Giới hạn mềm, công tắc hành trình, tăng/giảm tốc
 
-**App PC (C# WPF):**
+**App PC (C# Avalonia):**
 - Phân lớp: `UI → RobotService → RobotDriver → ITransport (SerialTransport | SimTransport)`
 - `Task<Response> SendAsync(string cmd, TimeSpan timeout)`, chờ `END`, retry có giới hạn
 - Xử lý: timeout, mất kết nối, tự kết nối lại, lệnh khi đang bận, alarm
@@ -53,9 +53,9 @@ Chưa có phần cứng thì dùng Wokwi (mô phỏng Arduino online) và com0co
 
 **Mục đích:** cho thấy hiểu phía tự động hóa (PLC, HMI) và nối được phần mềm PC với PLC.
 
-- CODESYS: băng tải phân loại 2 loại sản phẩm, viết bằng ladder + Structured Text, có timer/counter/sequence
-- Bật Modbus TCP server trong CODESYS, ánh xạ biến
-- HMI WPF: đèn trạng thái, Start/Stop/Reset, bộ đếm, đồ thị đơn giản, ghi log
+- OpenPLC Editor: băng tải phân loại 2 loại sản phẩm, viết bằng ladder + Structured Text, có timer/counter/sequence
+- Chạy OpenPLC Runtime bằng Docker, Modbus TCP server ở cổng 502, ánh xạ %IX/%QX/%IW/%QW sang coil/register
+- HMI Avalonia: đèn trạng thái, Start/Stop/Reset, bộ đếm, đồ thị đơn giản, ghi log
 - Kèm 1 trang ghi chú tiếng Việt về biến tần và servo
 
 ## Project 4 · EFEM Simulator (W15–W17) ⭐
@@ -66,7 +66,7 @@ Chưa có phần cứng thì dùng Wokwi (mô phỏng Arduino online) và com0co
 - Mỗi thiết bị là một state machine, lệnh bất đồng bộ, thời gian chạy giả lập
 - Mapping wafer → wafer map hiển thị màu (có / trống / lỗi)
 - Sequence: lấy wafer từ LP1 → Aligner → đặt vào LP2, có interlock
-- Lõi C++ (DLL): tính profile vận tốc hình thang và thời gian di chuyển, gọi qua P/Invoke
+- Lõi C++ (thư viện động `.dylib` trên Mac, `.dll` trên Windows): tính profile vận tốc hình thang và thời gian di chuyển, gọi qua P/Invoke
 - Alarm (mất chân không, lỗi mapping, timeout) + màn hình Recovery
 - Tùy chọn: trục robot nối với phần cứng của Project 2
 - Tài liệu: `DESIGN.md`, hướng dẫn vận hành (song ngữ), báo cáo kỹ thuật

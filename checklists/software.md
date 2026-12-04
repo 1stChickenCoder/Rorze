@@ -7,7 +7,7 @@
 - [ ] Thao tác bit: set/clear/toggle/test, mask, shift, đếm bit
 - [ ] Endianness, chuyển đổi byte order
 - [ ] Con trỏ, pointer arithmetic, con trỏ và mảng, con trỏ tới con trỏ
-- [ ] `malloc/free`, rò rỉ bộ nhớ, dangling pointer, dùng ASan/Valgrind
+- [ ] `malloc/free`, rò rỉ bộ nhớ, dangling pointer, dùng AddressSanitizer / `leaks`
 - [ ] struct, union, enum, padding, `#pragma pack`
 - [ ] Con trỏ hàm, callback, bảng lệnh
 - [ ] `static`, `const`, `volatile`, `extern`: ý nghĩa và khi nào dùng
@@ -26,7 +26,7 @@
 - [ ] unique_ptr, shared_ptr, weak_ptr
 - [ ] Exception vs error code, `noexcept`
 - [ ] std::thread, mutex, condition_variable, atomic; deadlock, race condition
-- [ ] Export DLL `extern "C"`
+- [ ] Export thư viện động (`.dylib`/`.dll`) với `extern "C"`
 
 ## C# / .NET
 - [ ] Value type vs reference type, struct vs class, boxing
@@ -36,8 +36,8 @@
 - [ ] Task, async/await, CancellationToken, timeout
 - [ ] `IDisposable`, `using`, GC cơ bản
 - [ ] Exception handling, logging (Serilog/NLog)
-- [ ] WinForms cơ bản
-- [ ] WPF: XAML, binding, MVVM, ICommand, Dispatcher
+- [ ] Avalonia: XAML, binding, MVVM, ICommand, Dispatcher
+- [ ] WPF/WinForms: biết mặt, chỉ ra được khác biệt với Avalonia (máy ảo Windows, tùy chọn)
 - [ ] `SerialPort`: cấu hình, DataReceived, ghép frame
 - [ ] TCP: `TcpClient`/`TcpListener`/`Socket`
 - [ ] P/Invoke, marshaling struct/string/callback
@@ -54,8 +54,9 @@
 - [ ] E84: biết mục đích và các tín hiệu chính
 
 ## Kỹ năng chung
+- [ ] CMake: build project C/C++ nhiều file và thư viện
 - [ ] Git: branch, merge, rebase cơ bản, pull request
-- [ ] Debug bằng Visual Studio: breakpoint, watch, call stack, debug đa luồng
+- [ ] Debug bằng VS Code/Rider (hoặc Visual Studio): breakpoint, watch, call stack, debug đa luồng
 - [ ] OOP/SOLID, design pattern: State, Observer, Command, Singleton, Factory
 - [ ] Đọc bản vẽ CAD cơ bản (lợi thế theo JD)
 - [ ] Viết tài liệu kỹ thuật, README

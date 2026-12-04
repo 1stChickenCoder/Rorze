@@ -7,7 +7,7 @@
 - [ ] Kinh nghiệm React 1 năm: viết theo hướng kỹ năng chuyển đổi được (Git, làm nhóm, debug, giao tiếp API, deadline), không cần chi tiết web
 - [ ] Mục Projects đặt **trên** mục kinh nghiệm: Project 2, 4, 3, 1 (theo thứ tự ấn tượng), mỗi cái 2–3 dòng có con số (số lệnh, số chu kỳ chạy thử, số test)
 - [ ] Link GitHub, video demo
-- [ ] Kỹ năng: C, C++, C#/.NET (WPF, WinForms), Serial/RS485/Modbus/TCP, Arduino, PLC (CODESYS), AutoCAD 2D, Git
+- [ ] Kỹ năng: C, C++, C#/.NET (Avalonia XAML/MVVM, WPF nếu đã làm), Serial/RS485/Modbus/TCP, Arduino, PLC (OpenPLC, IEC 61131-3), AutoCAD 2D, Git
 - [ ] Ngoại ngữ: TOEIC (nếu có), tiếng Nhật đang học
 - [ ] Nhờ ít nhất 1 người review
 

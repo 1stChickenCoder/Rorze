@@ -19,7 +19,7 @@
 - [ ] Cấu trúc PLC, chu kỳ quét, I/O số và tương tự
 - [ ] Ladder: NO/NC, coil, set/reset, timer, counter
 - [ ] Structured Text, sequence bằng CASE
-- [ ] Viết được chương trình băng tải phân loại trong CODESYS (hoặc GX Works/TIA)
+- [ ] Viết được chương trình băng tải phân loại trong OpenPLC (hoặc CODESYS/GX Works/TIA)
 - [ ] Biết tên dòng PLC phổ biến ở nhà máy Nhật: Mitsubishi (FX/iQ-R), Omron (CP/NX), Keyence (KV)
 - [ ] HMI: tag, màn hình, nút, đèn, alarm; nối HMI với PLC
 - [ ] Vision: biết pipeline cơ bản (camera, đèn, xử lý ảnh, kết quả OK/NG), biết tên Keyence/Cognex

@@ -9,7 +9,8 @@ Lý do chọn vị trí phần mềm làm chính: xem `docs/rorze-research.md` m
 1. **Từ thấp lên cao:** C → C++ → C#/.NET → giao tiếp thiết bị → hệ thống hoàn chỉnh. Song song: điện cơ bản → thiết bị điện → PLC → servo/biến tần.
 2. **Học bằng project có phần cứng thật.** Nhà tuyển dụng ghi "ưu tiên kinh nghiệm lập trình điều khiển phần cứng". Bạn chưa có kinh nghiệm đi làm mảng này, nên portfolio phải chứng minh thay.
 3. **Mọi thứ đều để lại dấu vết trên GitHub:** log mỗi ngày, code mỗi tuần, review mỗi Chủ nhật.
-4. **Thời lượng giả định:** bạn vẫn đi làm React. T2–T6 khoảng 2–2,5h/ngày, T7–CN 5–6h/ngày, tổng ~20h/tuần, ~400h cả lộ trình. Nếu có ít thời gian hơn, cắt phần tự động hóa trước, giữ phần phần mềm.
+4. **Máy học là Mac:** mọi công cụ đã đổi sang bản chạy trên Mac, xem [`docs/setup-macos.md`](docs/setup-macos.md).
+5. **Thời lượng giả định:** bạn vẫn đi làm React. T2–T6 khoảng 2–2,5h/ngày, T7–CN 5–6h/ngày, tổng ~20h/tuần, ~400h cả lộ trình. Nếu có ít thời gian hơn, cắt phần tự động hóa trước, giữ phần phần mềm.
 
 ## 6 giai đoạn
 
@@ -17,8 +18,8 @@ Lý do chọn vị trí phần mềm làm chính: xem `docs/rorze-research.md` m
 |---|---|---|---|---|
 | 0 · Chuẩn bị | W00 | 03–06/12 | Công cụ, tự chấm đầu vào, mua kit | Repo, checklist lần 1 |
 | 1 · Nền tảng | W01–W04 | 07/12–03/01 | C (bit, con trỏ, struct, state machine), điện cơ bản, thiết bị đóng cắt, động cơ, bản vẽ điện, AutoCAD 2D, Arduino UART | Bộ tách lệnh C, ring buffer, mô phỏng băng tải |
-| 2 · C++ & .NET | W05–W10 | 04/01–14/02 | C++ OOP/RAII/STL/đa luồng, C# OOP/async/event, WPF MVVM, SerialPort, PLC lý thuyết + ladder đầu tiên. Tết ở W09–W10 | **Project 1: SerialTool** |
-| 3 · Điều khiển thiết bị | W11–W15 | 15/02–21/03 | RS232/485, thiết kế giao thức, Modbus RTU/TCP, động cơ bước, PLC CODESYS, HMI, biến tần/servo, ngành bán dẫn, SECS/GEM, C++ ↔ C# | **Project 2: Mini Robot Controller**, **Project 3: PLC + HMI**, **nộp CV (W14)** |
+| 2 · C++ & .NET | W05–W10 | 04/01–14/02 | C++ OOP/RAII/STL/đa luồng, C# OOP/async/event, Avalonia (XAML/MVVM kiểu WPF), SerialPort, PLC lý thuyết + ladder đầu tiên. Tết ở W09–W10 | **Project 1: SerialTool** |
+| 3 · Điều khiển thiết bị | W11–W15 | 15/02–21/03 | RS232/485, thiết kế giao thức, Modbus RTU/TCP, động cơ bước, PLC OpenPLC, HMI, biến tần/servo, ngành bán dẫn, SECS/GEM, C++ ↔ C# | **Project 2: Mini Robot Controller**, **Project 3: PLC + HMI**, **nộp CV (W14)** |
 | 4 · Capstone | W16–W17 | 22/03–04/04 | EFEM Simulator (C# + lõi C++), tài liệu vận hành, báo cáo kỹ thuật, CV v2 | **Project 4: EFEM Simulator** |
 | 5 · Phỏng vấn | W18–W21 | 05/04–02/05 | Ôn kỹ thuật, điện/PLC, test logic, tiếng Anh/Nhật, 3 buổi mock | Sẵn sàng phỏng vấn |
 
@@ -36,9 +37,9 @@ Mục tiêu thực tế cho tiếng Nhật: không cần chứng chỉ, chỉ c�
 
 ## Portfolio cuối lộ trình
 
-1. **SerialTool** (W08–W09): terminal serial WPF, hex view, macro, log, test.
-2. **Mini Robot Controller** (W12–W13): firmware Arduino + động cơ bước nhận lệnh text như robot công nghiệp; app WPF phân lớp, xử lý lỗi, chế độ mô phỏng, recipe.
-3. **PLC + HMI** (W14): chương trình CODESYS (ladder + ST) + HMI C# qua Modbus TCP.
+1. **SerialTool** (W08–W09): terminal serial Avalonia, hex view, macro, log, test.
+2. **Mini Robot Controller** (W12–W13): firmware Arduino + động cơ bước nhận lệnh text như robot công nghiệp; app Avalonia phân lớp, xử lý lỗi, chế độ mô phỏng, recipe.
+3. **PLC + HMI** (W14): chương trình OpenPLC (ladder + ST) + HMI C# qua Modbus TCP.
 4. **EFEM Simulator** (W16–W17): mô phỏng load port, robot, aligner, wafer map, alarm/recovery; lõi C++ gọi qua P/Invoke; tài liệu vận hành + báo cáo kỹ thuật.
 
 Spec chi tiết: [`projects/README.md`](projects/README.md).

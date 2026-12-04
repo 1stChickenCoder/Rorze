@@ -13,7 +13,7 @@ _Cập nhật tự động: 04/12/2026_
 - 📅 Tuần hiện tại: **W00** · còn **143** ngày tới tuần phỏng vấn
 - 📝 Số ngày có log: **2** / 2 ngày đã qua · chuỗi hiện tại: **2** ngày
 
-**Tổng lộ trình:** `░░░░░░░░░░░░░░░░░░░░`  0.6% (2/347 việc)
+**Tổng lộ trình:** `░░░░░░░░░░░░░░░░░░░░`  0.6% (2/349 việc)
 
 **Kỹ năng (checklists):**
 
@@ -22,14 +22,14 @@ _Cập nhật tự động: 04/12/2026_
 | [application](checklists/application.md) | `░░░░░░░░░░░░`  0.0% | 0/21 |
 | [automation](checklists/automation.md) | `░░░░░░░░░░░░`  0.0% | 0/25 |
 | [languages](checklists/languages.md) | `░░░░░░░░░░░░`  0.0% | 0/18 |
-| [software](checklists/software.md) | `░░░░░░░░░░░░`  0.0% | 0/48 |
-| [question-bank](interview/question-bank.md) | `░░░░░░░░░░░░`  0.0% | 0/65 |
+| [software](checklists/software.md) | `░░░░░░░░░░░░`  0.0% | 0/49 |
+| [question-bank](interview/question-bank.md) | `░░░░░░░░░░░░`  0.0% | 0/66 |
 
 <details><summary>Chi tiết từng tuần</summary>
 
 | Tuần | Tiến độ | Xong |
 |---|---|---|
-| [W00](weeks/W00.md) ◀ tuần này | `██░░░░░░░░░░` 15.4% | 2/13 |
+| [W00](weeks/W00.md) ◀ tuần này | `██░░░░░░░░░░` 14.3% | 2/14 |
 | [W01](weeks/W01.md) | `░░░░░░░░░░░░`  0.0% | 0/23 |
 | [W02](weeks/W02.md) | `░░░░░░░░░░░░`  0.0% | 0/22 |
 | [W03](weeks/W03.md) | `░░░░░░░░░░░░`  0.0% | 0/20 |
@@ -37,7 +37,7 @@ _Cập nhật tự động: 04/12/2026_
 | [W05](weeks/W05.md) | `░░░░░░░░░░░░`  0.0% | 0/16 |
 | [W06](weeks/W06.md) | `░░░░░░░░░░░░`  0.0% | 0/15 |
 | [W07](weeks/W07.md) | `░░░░░░░░░░░░`  0.0% | 0/15 |
-| [W08](weeks/W08.md) | `░░░░░░░░░░░░`  0.0% | 0/17 |
+| [W08](weeks/W08.md) | `░░░░░░░░░░░░`  0.0% | 0/18 |
 | [W09](weeks/W09.md) | `░░░░░░░░░░░░`  0.0% | 0/12 |
 | [W10](weeks/W10.md) | `░░░░░░░░░░░░`  0.0% | 0/14 |
 | [W11](weeks/W11.md) | `░░░░░░░░░░░░`  0.0% | 0/15 |
@@ -70,11 +70,12 @@ _Cập nhật tự động: 04/12/2026_
 | [`notes/`](notes/) | Ghi chú lý thuyết (điện, PLC, bán dẫn...) |
 | [`interview/`](interview/question-bank.md) | Ngân hàng câu hỏi, câu chuyện STAR, ghi chép phỏng vấn thật |
 | [`docs/rorze-research.md`](docs/rorze-research.md) | Thông tin về công ty, vị trí, quy trình ứng tuyển |
+| [`docs/setup-macos.md`](docs/setup-macos.md) | Cài đặt và công cụ thay thế khi học trên Mac |
 
 ## Quy trình mỗi ngày (5 phút quản lý, còn lại là học)
 
 ```bash
-python scripts/new_day.py          # 1. tạo log hôm nay
+python3 scripts/new_day.py         # 1. tạo log hôm nay
 # 2. mở weeks/Wxx.md, làm việc của ngày hôm nay
 # 3. làm xong việc nào thì đổi "- [ ]" thành "- [x]"
 # 4. điền log: đã làm gì, học được gì, vướng gì

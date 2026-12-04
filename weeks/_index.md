@@ -10,7 +10,7 @@
 | [W05](W05.md) | 04/01 – 10/01 | C++ và C#/.NET | C++ lõi: class, RAII, kế thừa |
 | [W06](W06.md) | 11/01 – 17/01 | C++ và C#/.NET | C++ hiện đại + đa luồng |
 | [W07](W07.md) | 18/01 – 24/01 | C++ và C#/.NET | C# và .NET căn bản |
-| [W08](W08.md) | 25/01 – 31/01 | C++ và C#/.NET | WinForms/WPF + SerialPort → Project 1 |
+| [W08](W08.md) | 25/01 – 31/01 | C++ và C#/.NET | Giao diện desktop (Avalonia, làm quen WPF) + SerialPort → Project 1 |
 | [W09](W09.md) | 01/02 – 07/02 | C++ và C#/.NET | Hoàn thiện Project 1 (tuần trước Tết) |
 | [W10](W10.md) | 08/02 – 14/02 | C++ và C#/.NET | Tuần Tết: nhẹ nhàng + đọc về ngành bán dẫn |
 | [W11](W11.md) | 15/02 – 21/02 | Điều khiển thiết bị + PLC | Giao thức truyền thông: RS232/485, Modbus |
