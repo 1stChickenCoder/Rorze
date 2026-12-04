@@ -65,6 +65,7 @@ _Cập nhật tự động: 03/12/2026_
 | [`logs/`](logs/TEMPLATE.md) | Nhật ký mỗi ngày: `logs/YYYY/MM/YYYY-MM-DD.md` |
 | [`checklists/`](checklists/) | Checklist kỹ năng: phần mềm, tự động hóa, ngoại ngữ, hồ sơ |
 | [`projects/`](projects/README.md) | Spec 4 project portfolio + code |
+| [`lessons/`](lessons/) | Bài học theo ngày: lý thuyết + bài tập + đáp án |
 | [`exercises/`](exercises/) | Bài tập nhỏ theo tuần (C, C++, C#) |
 | [`notes/`](notes/) | Ghi chú lý thuyết (điện, PLC, bán dẫn...) |
 | [`interview/`](interview/question-bank.md) | Ngân hàng câu hỏi, câu chuyện STAR, ghi chép phỏng vấn thật |
