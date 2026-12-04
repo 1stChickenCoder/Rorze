@@ -8,12 +8,12 @@ Xuất phát điểm: kỹ sư Điện tử viễn thông (PTIT), 1 năm làm we
 
 <!-- PROGRESS:START -->
 
-_Cập nhật tự động: 03/12/2026_
+_Cập nhật tự động: 04/12/2026_
 
-- 📅 Tuần hiện tại: **W00** · còn **144** ngày tới tuần phỏng vấn
-- 📝 Số ngày có log: **1** / 1 ngày đã qua · chuỗi hiện tại: **1** ngày
+- 📅 Tuần hiện tại: **W00** · còn **143** ngày tới tuần phỏng vấn
+- 📝 Số ngày có log: **1** / 2 ngày đã qua · chuỗi hiện tại: **1** ngày
 
-**Tổng lộ trình:** `░░░░░░░░░░░░░░░░░░░░`  0.0% (0/347 việc)
+**Tổng lộ trình:** `░░░░░░░░░░░░░░░░░░░░`  0.0% (0/348 việc)
 
 **Kỹ năng (checklists):**
 
@@ -29,7 +29,7 @@ _Cập nhật tự động: 03/12/2026_
 
 | Tuần | Tiến độ | Xong |
 |---|---|---|
-| [W00](weeks/W00.md) ◀ tuần này | `░░░░░░░░░░░░`  0.0% | 0/13 |
+| [W00](weeks/W00.md) ◀ tuần này | `░░░░░░░░░░░░`  0.0% | 0/14 |
 | [W01](weeks/W01.md) | `░░░░░░░░░░░░`  0.0% | 0/23 |
 | [W02](weeks/W02.md) | `░░░░░░░░░░░░`  0.0% | 0/22 |
 | [W03](weeks/W03.md) | `░░░░░░░░░░░░`  0.0% | 0/20 |
@@ -65,6 +65,7 @@ _Cập nhật tự động: 03/12/2026_
 | [`logs/`](logs/TEMPLATE.md) | Nhật ký mỗi ngày: `logs/YYYY/MM/YYYY-MM-DD.md` |
 | [`checklists/`](checklists/) | Checklist kỹ năng: phần mềm, tự động hóa, ngoại ngữ, hồ sơ |
 | [`projects/`](projects/README.md) | Spec 4 project portfolio + code |
+| [`lessons/`](lessons/) | Bài học theo ngày: lý thuyết + bài tập + đáp án |
 | [`exercises/`](exercises/) | Bài tập nhỏ theo tuần (C, C++, C#) |
 | [`notes/`](notes/) | Ghi chú lý thuyết (điện, PLC, bán dẫn...) |
 | [`interview/`](interview/question-bank.md) | Ngân hàng câu hỏi, câu chuyện STAR, ghi chép phỏng vấn thật |
