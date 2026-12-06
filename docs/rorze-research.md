@@ -1,6 +1,6 @@
 # Rorze Robotech Hải Phòng: những gì tìm được
 
-_Cập nhật: 03/12/2026. Nguồn ở cuối file. Những gì ghi "suy luận" là mình đoán, chưa có nguồn xác nhận._
+_Cập nhật: 03/12/2026 (lộ trình bắt đầu 07/12/2026). Nguồn ở cuối file. Những gì ghi "suy luận" là mình đoán, chưa có nguồn xác nhận._
 
 ## 1. Công ty là ai
 

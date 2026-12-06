@@ -2,7 +2,7 @@
 
 Mỗi project nằm trong thư mục riêng, có README (tiếng Anh), ảnh/GIF demo, và hướng dẫn chạy. Đây là phần quan trọng nhất của CV.
 
-## Kit phần cứng (mua ở W00, khoảng 500–900 nghìn đồng tùy nơi mua)
+## Kit phần cứng (đặt mua ngày đầu tiên 07/12, khoảng 500–900 nghìn đồng tùy nơi mua)
 
 | Món | Dùng cho |
 |---|---|

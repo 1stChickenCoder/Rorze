@@ -9,14 +9,13 @@ import pathlib
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-W0_START = dt.date(2026, 12, 3)
 W1_START = dt.date(2026, 12, 7)
 DOW = ["T2", "T3", "T4", "T5", "T6", "T7", "CN"]
 
 
 def week_of(d: dt.date) -> int:
     if d < W1_START:
-        return 0
+        return 1
     return (d - W1_START).days // 7 + 1
 
 

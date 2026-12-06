@@ -1,6 +1,6 @@
 # 🤖 Road to Rorze · 04/2027
 
-Nhật ký tự học 5 tháng (03/12/2026 → 04/2027) để ứng tuyển **Lập trình viên / Kỹ sư thiết kế phần mềm (C/C++/.NET, điều khiển thiết bị)** tại **Rorze Robotech Hải Phòng**.
+Nhật ký tự học 5 tháng (bắt đầu thứ Hai 07/12/2026 → 04/2027) để ứng tuyển **Lập trình viên / Kỹ sư thiết kế phần mềm (C/C++/.NET, điều khiển thiết bị)** tại **Rorze Robotech Hải Phòng**.
 
 Xuất phát điểm: kỹ sư Điện tử viễn thông (PTIT), 1 năm làm web React, biết sơ về nhúng/VLSI/AWS. Đích: viết được phần mềm điều khiển thiết bị bằng C#/.NET và C/C++, hiểu nền tảng tự động hóa, có 4 project điều khiển phần cứng làm bằng chứng.
 
@@ -10,10 +10,10 @@ Xuất phát điểm: kỹ sư Điện tử viễn thông (PTIT), 1 năm làm we
 
 _Cập nhật tự động: 06/12/2026_
 
-- 📅 Tuần hiện tại: **W00** · còn **141** ngày tới tuần phỏng vấn
-- 📝 Số ngày có log: **2** / 4 ngày đã qua · chuỗi hiện tại: **0** ngày
+- 📅 Tuần hiện tại: **W01** · còn **141** ngày tới tuần phỏng vấn
+- 📝 Số ngày có log: **0** / 0 ngày đã qua · chuỗi hiện tại: **0** ngày
 
-**Tổng lộ trình:** `░░░░░░░░░░░░░░░░░░░░`  0.9% (3/349 việc)
+**Tổng lộ trình:** `░░░░░░░░░░░░░░░░░░░░`  0.0% (0/340 việc)
 
 **Kỹ năng (checklists):**
 
@@ -29,8 +29,7 @@ _Cập nhật tự động: 06/12/2026_
 
 | Tuần | Tiến độ | Xong |
 |---|---|---|
-| [W00](weeks/W00.md) ◀ tuần này | `███░░░░░░░░░` 21.4% | 3/14 |
-| [W01](weeks/W01.md) | `░░░░░░░░░░░░`  0.0% | 0/23 |
+| [W01](weeks/W01.md) ◀ tuần này | `░░░░░░░░░░░░`  0.0% | 0/28 |
 | [W02](weeks/W02.md) | `░░░░░░░░░░░░`  0.0% | 0/22 |
 | [W03](weeks/W03.md) | `░░░░░░░░░░░░`  0.0% | 0/20 |
 | [W04](weeks/W04.md) | `░░░░░░░░░░░░`  0.0% | 0/18 |
@@ -61,7 +60,7 @@ _Cập nhật tự động: 06/12/2026_
 | Thư mục / file | Dùng để |
 |---|---|
 | [`ROADMAP.md`](ROADMAP.md) | Lộ trình tổng: 6 giai đoạn, mốc kiểm tra, ngoại ngữ, portfolio |
-| [`weeks/`](weeks/_index.md) | Kế hoạch **từng ngày** của 22 tuần (W00–W21), có checkbox |
+| [`weeks/`](weeks/_index.md) | Kế hoạch **từng ngày** của 21 tuần (W01–W21), có checkbox |
 | [`logs/`](logs/TEMPLATE.md) | Nhật ký mỗi ngày: `logs/YYYY/MM/YYYY-MM-DD.md` |
 | [`checklists/`](checklists/) | Checklist kỹ năng: phần mềm, tự động hóa, ngoại ngữ, hồ sơ |
 | [`projects/`](projects/README.md) | Spec 4 project portfolio + code |

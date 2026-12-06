@@ -1,7 +1,7 @@
 # Checklist ngoại ngữ
 
 ## Tiếng Anh
-- [ ] Làm đề TOEIC thử lần 1 (W00). Điểm: ___
+- [ ] Làm đề TOEIC thử lần 1 (W01). Điểm: ___
 - [ ] 300 từ vựng TOEIC (W04)
 - [ ] 600 từ vựng TOEIC (W08)
 - [ ] TOEIC thử lần 2 (W08) ≥ 450. Điểm: ___

@@ -12,7 +12,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 README = ROOT / "README.md"
 START, END = "<!-- PROGRESS:START -->", "<!-- PROGRESS:END -->"
 W1_START = dt.date(2026, 12, 7)
-FIRST_DAY = dt.date(2026, 12, 3)
+FIRST_DAY = W1_START
 INTERVIEW = dt.date(2027, 4, 26)
 BOX = re.compile(r"^\s*- \[( |x|X)\]", re.M)
 
@@ -32,7 +32,9 @@ def log_dates() -> set[dt.date]:
     out = set()
     for p in (ROOT / "logs").rglob("*.md"):
         try:
-            out.add(dt.date.fromisoformat(p.stem))
+            d = dt.date.fromisoformat(p.stem)
+            if d >= FIRST_DAY:  # log khởi động trước 07/12 không tính
+                out.add(d)
         except ValueError:
             pass
     return out
@@ -49,7 +51,7 @@ def streak(dates: set[dt.date], today: dt.date) -> int:
 
 def main() -> None:
     today = dt.date.today()
-    cur_week = 0 if today < W1_START else (today - W1_START).days // 7 + 1
+    cur_week = 1 if today < W1_START else (today - W1_START).days // 7 + 1
 
     lines = [START, "", f"_Cập nhật tự động: {today:%d/%m/%Y}_", ""]
     dates = log_dates()

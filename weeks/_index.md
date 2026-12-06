@@ -2,8 +2,7 @@
 
 | Tuần | Thời gian | Giai đoạn | Chủ đề |
 |---|---|---|---|
-| [W00](W00.md) | 03/12 – 06/12 | Chuẩn bị | Dựng môi trường, đo điểm xuất phát |
-| [W01](W01.md) | 07/12 – 13/12 | Nền tảng C + điện cơ bản | C cơ bản cho chắc + điện cơ bản |
+| [W01](W01.md) | 07/12 – 13/12 | Nền tảng C + điện cơ bản | Khởi động + C cơ bản cho chắc + điện cơ bản |
 | [W02](W02.md) | 14/12 – 20/12 | Nền tảng C + điện cơ bản | Con trỏ, bộ nhớ, struct + thiết bị đóng cắt |
 | [W03](W03.md) | 21/12 – 27/12 | Nền tảng C + điện cơ bản | Cấu trúc dữ liệu, máy trạng thái + động cơ |
 | [W04](W04.md) | 28/12 – 03/01 | Nền tảng C + điện cơ bản | Bản vẽ điện, AutoCAD, Arduino + tổng kết GĐ1 |

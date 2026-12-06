@@ -1,4 +1,4 @@
-# Lộ trình 5 tháng: 03/12/2026 → 02/05/2027
+# Lộ trình 5 tháng: T2 07/12/2026 → 02/05/2027
 
 **Đích:** đủ năng lực phỏng vấn vị trí **Lập trình viên / Kỹ sư thiết kế phần mềm (C/C++/.NET, điều khiển thiết bị)** tại Rorze Robotech Hải Phòng vào tháng 4/2027, đồng thời có nền tảng tự động hóa để làm phương án dự phòng (vị trí Nhân viên tự động hóa).
 
@@ -12,12 +12,11 @@ Lý do chọn vị trí phần mềm làm chính: xem `docs/rorze-research.md` m
 4. **Máy học là Mac:** mọi công cụ đã đổi sang bản chạy trên Mac, xem [`docs/setup-macos.md`](docs/setup-macos.md).
 5. **Thời lượng giả định:** bạn vẫn đi làm React. T2–T6 khoảng 2–2,5h/ngày, T7–CN 5–6h/ngày, tổng ~20h/tuần, ~400h cả lộ trình. Nếu có ít thời gian hơn, cắt phần tự động hóa trước, giữ phần phần mềm.
 
-## 6 giai đoạn
+## 5 giai đoạn
 
 | Giai đoạn | Tuần | Thời gian | Nội dung chính | Sản phẩm |
 |---|---|---|---|---|
-| 0 · Chuẩn bị | W00 | 03–06/12 | Công cụ, tự chấm đầu vào, mua kit | Repo, checklist lần 1 |
-| 1 · Nền tảng | W01–W04 | 07/12–03/01 | C (bit, con trỏ, struct, state machine), điện cơ bản, thiết bị đóng cắt, động cơ, bản vẽ điện, AutoCAD 2D, Arduino UART | Bộ tách lệnh C, ring buffer, mô phỏng băng tải |
+| 1 · Nền tảng | W01–W04 | 07/12–03/01 | Cài công cụ, kiểm tra đầu vào, mua kit; C (bit, con trỏ, struct, state machine), điện cơ bản, thiết bị đóng cắt, động cơ, bản vẽ điện, AutoCAD 2D, Arduino UART | Bộ tách lệnh C, ring buffer, mô phỏng băng tải |
 | 2 · C++ & .NET | W05–W10 | 04/01–14/02 | C++ OOP/RAII/STL/đa luồng, C# OOP/async/event, Avalonia (XAML/MVVM kiểu WPF), SerialPort, PLC lý thuyết + ladder đầu tiên. Tết ở W09–W10 | **Project 1: SerialTool** |
 | 3 · Điều khiển thiết bị | W11–W15 | 15/02–21/03 | RS232/485, thiết kế giao thức, Modbus RTU/TCP, động cơ bước, PLC OpenPLC, HMI, biến tần/servo, ngành bán dẫn, SECS/GEM, C++ ↔ C# | **Project 2: Mini Robot Controller**, **Project 3: PLC + HMI**, **nộp CV (W14)** |
 | 4 · Capstone | W16–W17 | 22/03–04/04 | EFEM Simulator (C# + lõi C++), tài liệu vận hành, báo cáo kỹ thuật, CV v2 | **Project 4: EFEM Simulator** |
@@ -29,7 +28,7 @@ Chi tiết từng ngày: [`weeks/_index.md`](weeks/_index.md).
 
 | Thời gian | Tiếng Anh (20'/ngày) | Tiếng Nhật (15'/ngày, từ W05) |
 |---|---|---|
-| W00–W08 | Từ vựng TOEIC 600 từ (Anki), Listening Part 1–2, Reading Part 5. Đích: TOEIC thử ≥ 500 | W05–W08: thuộc hiragana, katakana |
+| W01–W08 | Từ vựng TOEIC 600 từ (Anki), Listening Part 1–2, Reading Part 5. Đích: TOEIC thử ≥ 500 | W05–W08: thuộc hiragana, katakana |
 | W09–W15 | Đọc tài liệu kỹ thuật tiếng Anh (datasheet, Microsoft Learn), viết README bằng tiếng Anh | Chào hỏi, số đếm, câu cơ bản (Minna no Nihongo bài 1–5) |
 | W16–W21 | Nói: tự giới thiệu, giải thích project, trả lời câu hỏi phỏng vấn, ghi âm | 自己紹介 (tự giới thiệu), từ công sở: 報連相, 5S, 改善, よろしくお願いします |
 
