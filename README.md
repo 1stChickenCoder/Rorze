@@ -8,10 +8,10 @@ Xuất phát điểm: kỹ sư Điện tử viễn thông (PTIT), 1 năm làm we
 
 <!-- PROGRESS:START -->
 
-_Cập nhật tự động: 08/12/2026_
+_Cập nhật tự động: 09/12/2026_
 
-- 📅 Tuần hiện tại: **W01** · còn **139** ngày tới tuần phỏng vấn
-- 📝 Số ngày có log: **0** / 2 ngày đã qua · chuỗi hiện tại: **0** ngày
+- 📅 Tuần hiện tại: **W01** · còn **138** ngày tới tuần phỏng vấn
+- 📝 Số ngày có log: **0** / 3 ngày đã qua · chuỗi hiện tại: **0** ngày
 
 **Tổng lộ trình:** `░░░░░░░░░░░░░░░░░░░░`  0.0% (0/340 việc)
 
